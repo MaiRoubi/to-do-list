@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="containar">
+
+        <h1>My Tasks</h1>
+
+        <input type="text" id="task" placeholder="Enter your task">
+        <button id="add">+</button>
+
+        <div>
+            Urgent:
+            Yes <input type="radio" name="urgent" id="yes">
+            No <input type="radio" name="urgent" id="no" checked>
+        </div>
+
+        <div class="filters">
+            <button id="all">All</button>
+            <button id="active">Active</button>
+            <button id="completed">Completed</button>
+        </div>
+
+        <button id="deleteCompleted">Delete Completed</button>
+
+        <div id="list"></div>
+
+        <div class="stats">
+            <p>Total Tasks: <span id="total">0</span></p>
+            <p>Active Tasks: <span id="remaining">0</span></p>
+            <p>Completed Tasks: <span id="done">0</span></p>
+        </div>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
